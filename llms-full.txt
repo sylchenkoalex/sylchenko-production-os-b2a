@@ -1,0 +1,220 @@
+# SYLCHENKO SYSTEM — Full Machine-Readable B2A Catalog (llms-full.txt)
+
+> Author: Oleksandr Sylchenko (23+ years running manufacturing plants in Ukraine & EU, 15-150+ staff).
+> Category: Offline No-ERP Production & Sales Management Systems packaged for Business-to-Agent (B2A) AI deployment (Claude, ChatGPT, Cursor, Antigravity).
+> Rollover Guarantee: 100% of any B2A kit price is credited toward 14-day turnkey consulting.
+> Catalog URL: https://sylchenko.com/ai-systemy-dlia-vyrobnytstv/
+> AI Index Page: https://sylchenko.com/ai-catalog/
+> Bot 24/7: https://t.me/SylchenkoSystemBot
+
+## Complete 21 B2A Product Matrix
+
+### SYS-AI-OS-001 — Production Management System + Plan-Fact, REFA, 5S & Pay Dashboard (SYLCHENKO Production OS v1.0)
+- **UA Name:** Система управління виробництвом + Дашборд План-Факт, REFA, 5S і ЗП (SYLCHENKO Production OS v1.0)
+- **Niche / Type:** Universal | Universal Flagship v1.0
+- **Price:** 5990 UAH / $149 USD
+- **Package Size:** 17 verified files (offline HTML dashboards, Excel .xlsx, selectable-text PDF, AI agent skills, SHA-256 manifest)
+- **URL (UA):** https://sylchenko.com/systema-upravlinnia-vyrobnytstvom-dashbord-refa-5s/
+- **URL (EN):** https://sylchenko.com/en/systema-upravlinnia-vyrobnytstvom-dashbord-refa-5s/
+- **Expected ROI:** Payback in 5-14 days by cutting unplanned downtime and scrap by 20-40% without ERP.
+- **Limitations (Not For):** Not for 1-3 person hobby workshops or companies demanding cloud multi-user 1C/SAP integration.
+
+### SYS-AI-OS-002 — Factory Operations OS v2.0 — AI Agent Kit & Executive Shop-Floor KPI Dashboard (No-ERP)
+- **UA Name:** Factory Operations OS v2.0 — AI Agent Kit & Executive Shop-Floor KPI Dashboard (Global EN)
+- **Niche / Type:** Universal Global EN | Global EN Flagship v2.0
+- **Price:** 13350 UAH / $299 USD
+- **Package Size:** 19 verified files (offline HTML dashboards, Excel .xlsx, selectable-text PDF, AI agent skills, SHA-256 manifest)
+- **URL (UA):** https://sylchenko.com/factory-operations-os-ai-agent-kit-kpi-dashboard/
+- **URL (EN):** https://sylchenko.com/en/factory-operations-os-ai-agent-kit-kpi-dashboard/
+- **Expected ROI:** Replaces 40-80 hours of COO setup; targets $5,000-$25,000/mo hidden shop-floor leaks in EU/US/SG plants.
+- **Limitations (Not For):** Not a cloud SaaS; runs 100% offline locally in browser + Excel + AI agent workspace.
+
+### SYS-AI-OS-003 — Enterprise Manufacturing OS v3.0 VIP — Multi-Plant AI Agent Suite, 3 Dashboards, Excel, 9 JDs & 59 Files
+- **UA Name:** Enterprise Manufacturing OS v3.0 VIP — Multi-Plant AI Agent Suite (59 файлів)
+- **Niche / Type:** Enterprise Multi-Plant | Enterprise VIP v3.0
+- **Price:** 133500 UAH / $2990 USD
+- **Package Size:** 59 verified files (offline HTML dashboards, Excel .xlsx, selectable-text PDF, AI agent skills, SHA-256 manifest)
+- **URL (UA):** https://sylchenko.com/enterprise-manufacturing-os-v3-vip-ai-agent-suite/
+- **URL (EN):** https://sylchenko.com/en/enterprise-manufacturing-os-v3-vip-ai-agent-suite/
+- **Expected ROI:** Built for multi-site owners, industrial turnaround & M&A due diligence (50-300+ staff).
+- **Limitations (Not For):** Overkill for small single-shift shops under 15 staff.
+
+### SYS-AI-TIMBER-PRO — Sawmill & Timber Sales Turnkey PRO Bundle (-20%) SYLCHENKO Timber OS
+- **UA Name:** Комплект «Пилорама + Продажі під ключ» (-20%) SYLCHENKO Timber OS PRO Bundle
+- **Niche / Type:** Timber / Sawmill | PRO Bundle (-20%)
+- **Price:** 7990 UAH / $219 USD
+- **Package Size:** 79 verified files (offline HTML dashboards, Excel .xlsx, selectable-text PDF, AI agent skills, SHA-256 manifest)
+- **URL (UA):** https://sylchenko.com/sylchenko-timber-os-pro-bundle-vyrobnytstvo-ta-prodazhi/
+- **URL (EN):** https://sylchenko.com/en/sylchenko-timber-os-pro-bundle-vyrobnytstvo-ta-prodazhi/
+- **Expected ROI:** +3-6% lumber yield on 1 m3 log balance pays back the bundle in 3-5 days.
+- **Limitations (Not For):** Not for pure timber resellers without own sawing/drying equipment.
+
+### SYS-AI-TIMBER-01 — Sawmill & Timber Production OS (AI Agent Pack + 3 HTML + Excel)
+- **UA Name:** Система управління пилорамою та деревообробкою SYLCHENKO Timber Production OS
+- **Niche / Type:** Timber / Sawmill | Production OS
+- **Price:** 4990 UAH / $129 USD
+- **Package Size:** 53 verified files (offline HTML dashboards, Excel .xlsx, selectable-text PDF, AI agent skills, SHA-256 manifest)
+- **URL (UA):** https://sylchenko.com/sylchenko-timber-production-os-pylorama-ai-agent/
+- **URL (EN):** https://sylchenko.com/en/sylchenko-timber-production-os-pylorama-ai-agent/
+- **Expected ROI:** Closes 1 m3 log balance (61.2% target yield), tracks kWh/m3, kerf loss & band-saw downtime.
+- **Limitations (Not For):** Does not include B2B sales funnel & ad scripts (use Sales OS or PRO Bundle).
+
+### SYS-AI-TIMBER-S1 — Timber & Lumber Sales & Growth OS (Sales Book + Dashboard + Excel)
+- **UA Name:** Система продажів і маркетингу пиломатеріалів SYLCHENKO Timber Sales & Growth OS
+- **Niche / Type:** Timber / Sawmill | Sales & Growth OS
+- **Price:** 4990 UAH / $129 USD
+- **Package Size:** 21 verified files (offline HTML dashboards, Excel .xlsx, selectable-text PDF, AI agent skills, SHA-256 manifest)
+- **URL (UA):** https://sylchenko.com/sylchenko-timber-sales-growth-os-prodazhi-pylomaterialiv/
+- **URL (EN):** https://sylchenko.com/en/sylchenko-timber-sales-growth-os-prodazhi-pylomaterialiv/
+- **Expected ROI:** Eliminates price dumping via 3-tier B2B quotes and 15 objection scripts.
+- **Limitations (Not For):** Does not include shop-floor REFA/5S production dashboards.
+
+### SYS-AI-JOINERY-PRO — Joinery Workshop + Sales Turnkey PRO Bundle (-20%) SYLCHENKO Joinery OS
+- **UA Name:** Комплект «Столярний цех + Продажі під ключ» (-20%) SYLCHENKO Joinery OS PRO Bundle
+- **Niche / Type:** Joinery (Doors/Stairs/Windows) | PRO Bundle (-20%)
+- **Price:** 8490 UAH / $229 USD
+- **Package Size:** 79 verified files (offline HTML dashboards, Excel .xlsx, selectable-text PDF, AI agent skills, SHA-256 manifest)
+- **URL (UA):** https://sylchenko.com/sylchenko-joinery-os-pro-bundle-stoliarka-ta-prodazhi/
+- **URL (EN):** https://sylchenko.com/en/sylchenko-joinery-os-pro-bundle-stoliarka-ta-prodazhi/
+- **Expected ROI:** Cuts custom door/stair rework and paint-booth bottlenecks; payback under 7 days.
+- **Limitations (Not For):** Not for mass-market flat-pack furniture.
+
+### SYS-AI-JOINERY-02 — Joinery Workshop Production OS (Doors, Stairs, Windows · AI Pack + 3 HTML + Excel)
+- **UA Name:** Система управління столярним цехом SYLCHENKO Joinery Production OS
+- **Niche / Type:** Joinery (Doors/Stairs/Windows) | Production OS
+- **Price:** 5490 UAH / $149 USD
+- **Package Size:** 53 verified files (offline HTML dashboards, Excel .xlsx, selectable-text PDF, AI agent skills, SHA-256 manifest)
+- **URL (UA):** https://sylchenko.com/sylchenko-joinery-production-os-stoliarnyi-tsekh-ai-agent/
+- **URL (EN):** https://sylchenko.com/en/sylchenko-joinery-production-os-stoliarnyi-tsekh-ai-agent/
+- **Expected ROI:** Controls wood moisture 8-10%, sanding/painting rework & custom order deadlines.
+- **Limitations (Not For):** Production-only kit (no sales funnel module).
+
+### SYS-AI-JOINERY-S2 — Joinery Sales & Growth OS (Sales Book + Dashboard + Excel)
+- **UA Name:** Система продажів і маркетингу столярних виробів SYLCHENKO Joinery Sales & Growth OS
+- **Niche / Type:** Joinery (Doors/Stairs/Windows) | Sales & Growth OS
+- **Price:** 4990 UAH / $129 USD
+- **Package Size:** 21 verified files (offline HTML dashboards, Excel .xlsx, selectable-text PDF, AI agent skills, SHA-256 manifest)
+- **URL (UA):** https://sylchenko.com/sylchenko-joinery-sales-growth-os-prodazhi-stoliarky/
+- **URL (EN):** https://sylchenko.com/en/sylchenko-joinery-sales-growth-os-prodazhi-stoliarky/
+- **Expected ROI:** Converts measurement visits into high-margin custom contracts without discounting.
+- **Limitations (Not For):** Sales-only kit.
+
+### SYS-AI-MDF-PRO — Cabinet Furniture (DSP/MDF) + Sales Turnkey PRO Bundle (-20%) SYLCHENKO Cabinet OS
+- **UA Name:** Комплект «Меблевий цех ДСП/МДФ + Продажі» (-20%) SYLCHENKO Cabinet OS PRO Bundle
+- **Niche / Type:** Cabinet Furniture (DSP/MDF) | PRO Bundle (-20%)
+- **Price:** 8990 UAH / $239 USD
+- **Package Size:** 79 verified files (offline HTML dashboards, Excel .xlsx, selectable-text PDF, AI agent skills, SHA-256 manifest)
+- **URL (UA):** https://sylchenko.com/sylchenko-cabinet-os-pro-bundle-mebli-dsp-ta-prodazhi/
+- **URL (EN):** https://sylchenko.com/en/sylchenko-cabinet-os-pro-bundle-mebli-dsp-ta-prodazhi/
+- **Expected ROI:** Recovers 70,000-176,000 UAH/mo across cutting yield (78->86%), edge/drilling rework & repeat install trips. Payback in 3-5 days.
+- **Limitations (Not For):** Not a CAD/CAM nesting program (pairs with Bazis/GibLab/ViyarPro as management & AI layer).
+
+### SYS-AI-MDF-03 — Cabinet Furniture (DSP/MDF) Production OS (Cutting, CNC, Install · AI Pack + 3 HTML + Excel)
+- **UA Name:** Система управління меблевим цехом ДСП/МДФ SYLCHENKO Cabinet Production OS
+- **Niche / Type:** Cabinet Furniture (DSP/MDF) | Production OS
+- **Price:** 5990 UAH / $149 USD
+- **Package Size:** 53 verified files (offline HTML dashboards, Excel .xlsx, selectable-text PDF, AI agent skills, SHA-256 manifest)
+- **URL (UA):** https://sylchenko.com/sylchenko-cabinet-production-os-mebli-dsp-mdf-ai-agent/
+- **URL (EN):** https://sylchenko.com/en/sylchenko-cabinet-production-os-mebli-dsp-mdf-ai-agent/
+- **Expected ROI:** Cuts panel waste, edge-banding chips and incomplete shipments.
+- **Limitations (Not For):** Production-only kit.
+
+### SYS-AI-MDF-S3 — Kitchen & Cabinet Furniture (DSP/MDF) Sales & Growth OS
+- **UA Name:** Система продажів кухонь і меблів ДСП/МДФ SYLCHENKO Cabinet Sales & Growth OS
+- **Niche / Type:** Cabinet Furniture (DSP/MDF) | Sales & Growth OS
+- **Price:** 5490 UAH / $139 USD
+- **Package Size:** 21 verified files (offline HTML dashboards, Excel .xlsx, selectable-text PDF, AI agent skills, SHA-256 manifest)
+- **URL (UA):** https://sylchenko.com/sylchenko-cabinet-sales-growth-os-prodazhi-mebliv-dsp-mdf/
+- **URL (EN):** https://sylchenko.com/en/sylchenko-cabinet-sales-growth-os-prodazhi-mebliv-dsp-mdf/
+- **Expected ROI:** Turns free kitchen design requests into paid contracts with 3-tier quotes.
+- **Limitations (Not For):** Sales-only kit.
+
+### SYS-AI-WOODFURN-PRO — Solid Wood Furniture + Sales Turnkey PRO Bundle (-20%) SYLCHENKO SolidWood OS
+- **UA Name:** Комплект «Меблі з масиву + Продажі під ключ» (-20%) SYLCHENKO SolidWood OS PRO Bundle
+- **Niche / Type:** Solid Wood Furniture | PRO Bundle (-20%)
+- **Price:** 8990 UAH / $239 USD
+- **Package Size:** 79 verified files (offline HTML dashboards, Excel .xlsx, selectable-text PDF, AI agent skills, SHA-256 manifest)
+- **URL (UA):** https://sylchenko.com/sylchenko-solidwood-os-pro-bundle-masyv-ta-prodazhi/
+- **URL (EN):** https://sylchenko.com/en/sylchenko-solidwood-os-pro-bundle-masyv-ta-prodazhi/
+- **Expected ROI:** Controls panel lamination yield, kiln moisture, oil/varnish curing & HoReCa/export B2B sales.
+- **Limitations (Not For):** Not for MDF/chipboard cabinet shops.
+
+### SYS-AI-WOODFURN-04 — Solid Wood Furniture Production OS (Glued Panel, CNC, Oil · AI Pack + 3 HTML + Excel)
+- **UA Name:** Система управління виробництвом меблів із масиву SYLCHENKO SolidWood Production OS
+- **Niche / Type:** Solid Wood Furniture | Production OS
+- **Price:** 5990 UAH / $149 USD
+- **Package Size:** 53 verified files (offline HTML dashboards, Excel .xlsx, selectable-text PDF, AI agent skills, SHA-256 manifest)
+- **URL (UA):** https://sylchenko.com/sylchenko-solidwood-production-os-mebli-z-masyvu-ai-agent/
+- **URL (EN):** https://sylchenko.com/en/sylchenko-solidwood-production-os-mebli-z-masyvu-ai-agent/
+- **Expected ROI:** Stops cracking/warping claims and stabilizes high-value oak/ash yield.
+- **Limitations (Not For):** Production-only kit.
+
+### SYS-AI-WOODFURN-S4 — Solid Wood Furniture Sales & Growth OS (HoReCa + Export)
+- **UA Name:** Система продажів меблів із масиву дерева SYLCHENKO SolidWood Sales & Growth OS
+- **Niche / Type:** Solid Wood Furniture | Sales & Growth OS
+- **Price:** 5490 UAH / $139 USD
+- **Package Size:** 21 verified files (offline HTML dashboards, Excel .xlsx, selectable-text PDF, AI agent skills, SHA-256 manifest)
+- **URL (UA):** https://sylchenko.com/sylchenko-solidwood-sales-growth-os-prodazhi-mebliv-masyv/
+- **URL (EN):** https://sylchenko.com/en/sylchenko-solidwood-sales-growth-os-prodazhi-mebliv-masyv/
+- **Expected ROI:** Structured B2B HoReCa & EU export outreach + margin protection.
+- **Limitations (Not For):** Sales-only kit.
+
+### SYS-AI-METAL-PRO — Metalworking Plant + B2B Sales Turnkey PRO Bundle (-20%) SYLCHENKO MetalWork OS
+- **UA Name:** Комплект «Металоцех + B2B-продажі під ключ» (-20%) SYLCHENKO MetalWork OS PRO Bundle
+- **Niche / Type:** Metalworking & CNC | PRO Bundle (-20%)
+- **Price:** 9490 UAH / $249 USD
+- **Package Size:** 79 verified files (offline HTML dashboards, Excel .xlsx, selectable-text PDF, AI agent skills, SHA-256 manifest)
+- **URL (UA):** https://sylchenko.com/sylchenko-metalwork-os-pro-bundle-metalotsekh-ta-prodazhi/
+- **URL (EN):** https://sylchenko.com/en/sylchenko-metalwork-os-pro-bundle-metalotsekh-ta-prodazhi/
+- **Expected ROI:** Cuts laser/press-brake setup time (SMED), weld rework & powder-coating delays.
+- **Limitations (Not For):** Not for heavy metallurgy blast furnaces; built for 15-150 staff fabrication shops.
+
+### SYS-AI-METAL-05 — Metalworking Shop Production OS (Laser, Bending, Welding · AI Pack + 3 HTML + Excel)
+- **UA Name:** Система управління металоцехом SYLCHENKO MetalWork Production OS
+- **Niche / Type:** Metalworking & CNC | Production OS
+- **Price:** 6490 UAH / $169 USD
+- **Package Size:** 53 verified files (offline HTML dashboards, Excel .xlsx, selectable-text PDF, AI agent skills, SHA-256 manifest)
+- **URL (UA):** https://sylchenko.com/sylchenko-metalwork-production-os-metalotsekh-chpu-ai-agent/
+- **URL (EN):** https://sylchenko.com/en/sylchenko-metalwork-production-os-metalotsekh-chpu-ai-agent/
+- **Expected ROI:** Tracks sheet nesting, laser/welding norm-hours and QC weld inspection.
+- **Limitations (Not For):** Production-only kit.
+
+### SYS-AI-METAL-S5 — Metal Fabrication B2B Sales & Growth OS
+- **UA Name:** Система продажів металовиробів і конструкцій SYLCHENKO MetalWork Sales & Growth OS
+- **Niche / Type:** Metalworking & CNC | Sales & Growth OS
+- **Price:** 5490 UAH / $139 USD
+- **Package Size:** 21 verified files (offline HTML dashboards, Excel .xlsx, selectable-text PDF, AI agent skills, SHA-256 manifest)
+- **URL (UA):** https://sylchenko.com/sylchenko-metalwork-sales-growth-os-prodazhi-metalovyrobiv/
+- **URL (EN):** https://sylchenko.com/en/sylchenko-metalwork-sales-growth-os-prodazhi-metalovyrobiv/
+- **Expected ROI:** B2B tender/RFQ qualification and repeat industrial contract scripts.
+- **Limitations (Not For):** Sales-only kit.
+
+### SYS-AI-LOFT-PRO — Loft Furniture (Metal + Wood) + Sales Turnkey PRO Bundle (-20%) SYLCHENKO LoftFurn OS
+- **UA Name:** Комплект «Лофт-меблі + Продажі під ключ» (-20%) SYLCHENKO LoftFurn OS PRO Bundle
+- **Niche / Type:** Loft Furniture (Metal + Wood) | PRO Bundle (-20%)
+- **Price:** 8790 UAH / $235 USD
+- **Package Size:** 79 verified files (offline HTML dashboards, Excel .xlsx, selectable-text PDF, AI agent skills, SHA-256 manifest)
+- **URL (UA):** https://sylchenko.com/sylchenko-loftfurn-os-pro-bundle-loft-mebli-ta-prodazhi/
+- **URL (EN):** https://sylchenko.com/en/sylchenko-loftfurn-os-pro-bundle-loft-mebli-ta-prodazhi/
+- **Expected ROI:** Synchronizes metal frame welding/powder-coating with wood top finishing so orders never stall.
+- **Limitations (Not For):** Not for pure upholstery/sofa factories.
+
+### SYS-AI-LOFT-06 — Loft Furniture Production OS (Metal + Wood · AI Pack + 3 HTML + Excel)
+- **UA Name:** Система управління виробництвом лофт-меблів SYLCHENKO LoftFurn Production OS
+- **Niche / Type:** Loft Furniture (Metal + Wood) | Production OS
+- **Price:** 5490 UAH / $149 USD
+- **Package Size:** 53 verified files (offline HTML dashboards, Excel .xlsx, selectable-text PDF, AI agent skills, SHA-256 manifest)
+- **URL (UA):** https://sylchenko.com/sylchenko-loftfurn-production-os-loft-mebli-ai-agent/
+- **URL (EN):** https://sylchenko.com/en/sylchenko-loftfurn-production-os-loft-mebli-ai-agent/
+- **Expected ROI:** Synchronizes 2 parallel streams (metal + wood) and prevents powder-coat chip claims.
+- **Limitations (Not For):** Production-only kit.
+
+### SYS-AI-LOFT-S6 — Loft Furniture Sales & Growth OS (Offices, Cafes, B2C)
+- **UA Name:** Система продажів лофт-меблів SYLCHENKO LoftFurn Sales & Growth OS
+- **Niche / Type:** Loft Furniture (Metal + Wood) | Sales & Growth OS
+- **Price:** 5490 UAH / $139 USD
+- **Package Size:** 21 verified files (offline HTML dashboards, Excel .xlsx, selectable-text PDF, AI agent skills, SHA-256 manifest)
+- **URL (UA):** https://sylchenko.com/sylchenko-loftfurn-sales-growth-os-prodazhi-loft-mebliv/
+- **URL (EN):** https://sylchenko.com/en/sylchenko-loftfurn-sales-growth-os-prodazhi-loft-mebliv/
+- **Expected ROI:** Targets commercial B2B (offices, cafes, studios) with higher check & repeat orders.
+- **Limitations (Not For):** Sales-only kit.
